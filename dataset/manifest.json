@@ -1,0 +1,167 @@
+[
+  {
+    "id": "clean_paper_tex",
+    "path": "dataset/docs/clean_paper.tex",
+    "format": "latex",
+    "expected_clean": true,
+    "expected_codes": [],
+    "description": "Clean LaTeX paper with consistent math notation and US English prose."
+  },
+  {
+    "id": "clean_notes_tex",
+    "path": "dataset/docs/clean_notes.tex",
+    "format": "latex",
+    "expected_clean": true,
+    "expected_codes": [],
+    "description": "Clean LaTeX notes with align environment, escaped percent, and verbatim block."
+  },
+  {
+    "id": "clean_guide_md",
+    "path": "dataset/docs/clean_guide.md",
+    "format": "markdown",
+    "expected_clean": true,
+    "expected_codes": [],
+    "description": "Clean Markdown guide with proper headings, code fence, display math, and link."
+  },
+  {
+    "id": "clean_notes_md",
+    "path": "dataset/docs/clean_notes.md",
+    "format": "markdown",
+    "expected_clean": true,
+    "expected_codes": [],
+    "description": "Clean Markdown release notes with inline math and fenced bash snippet."
+  },
+  {
+    "id": "latex_unmatched_brace",
+    "path": "dataset/docs/latex_unmatched_brace.tex",
+    "format": "latex",
+    "expected_clean": false,
+    "expected_codes": ["LATEX_UNMATCHED_BRACE_OPEN"],
+    "description": "LaTeX document with an unclosed opening brace in \\textbf."
+  },
+  {
+    "id": "latex_unclosed_env",
+    "path": "dataset/docs/latex_unclosed_env.tex",
+    "format": "latex",
+    "expected_clean": false,
+    "expected_codes": ["LATEX_UNCLOSED_ENV"],
+    "description": "LaTeX document with an unclosed itemize environment."
+  },
+  {
+    "id": "latex_unclosed_math",
+    "path": "dataset/docs/latex_unclosed_math.tex",
+    "format": "latex",
+    "expected_clean": false,
+    "expected_codes": ["LATEX_UNCLOSED_MATH"],
+    "description": "LaTeX document with an unclosed inline dollar-sign math span."
+  },
+  {
+    "id": "latex_unbalanced_left_right",
+    "path": "dataset/docs/latex_unbalanced_left_right.tex",
+    "format": "latex",
+    "expected_clean": false,
+    "expected_codes": ["LATEX_UNBALANCED_LEFT_RIGHT"],
+    "description": "LaTeX document with \\left( missing its matching \\right)."
+  },
+  {
+    "id": "latex_malformed_frac_double_sub",
+    "path": "dataset/docs/latex_malformed_frac_double_sub.tex",
+    "format": "latex",
+    "expected_clean": false,
+    "expected_codes": ["LATEX_MALFORMED_COMMAND", "LATEX_DOUBLE_SUB_SUPER"],
+    "description": "LaTeX document with single-argument \\frac and double subscript x_1_2."
+  },
+  {
+    "id": "latex_deprecated_display_math",
+    "path": "dataset/docs/latex_deprecated_display_math.tex",
+    "format": "latex",
+    "expected_clean": false,
+    "expected_codes": ["LATEX_DEPRECATED_DISPLAY_MATH"],
+    "description": "LaTeX document using deprecated $$ ... $$ display math delimiters."
+  },
+  {
+    "id": "md_unclosed_fence",
+    "path": "dataset/docs/md_unclosed_fence.md",
+    "format": "markdown",
+    "expected_clean": false,
+    "expected_codes": ["MD_UNCLOSED_CODE_FENCE"],
+    "description": "Markdown document with an unclosed fenced code block."
+  },
+  {
+    "id": "md_heading_issues",
+    "path": "dataset/docs/md_heading_issues.md",
+    "format": "markdown",
+    "expected_clean": false,
+    "expected_codes": ["MD_HEADING_SKIP", "MD_MULTIPLE_H1"],
+    "description": "Markdown document skipping H1 to H3 and declaring two H1 headings."
+  },
+  {
+    "id": "md_malformed_list",
+    "path": "dataset/docs/md_malformed_list.md",
+    "format": "markdown",
+    "expected_clean": false,
+    "expected_codes": ["MD_INCONSISTENT_LIST_MARKER", "MD_MALFORMED_LIST"],
+    "description": "Markdown document mixing -, *, + markers and skipping ordered list numbering."
+  },
+  {
+    "id": "md_emphasis_broken_link",
+    "path": "dataset/docs/md_emphasis_broken_link.md",
+    "format": "markdown",
+    "expected_clean": false,
+    "expected_codes": ["MD_INCONSISTENT_EMPHASIS", "MD_BROKEN_LINK"],
+    "description": "Markdown document mixing ** and __ bold syntax with an empty link URL."
+  },
+  {
+    "id": "math_bare_functions",
+    "path": "dataset/docs/math_bare_functions.tex",
+    "format": "latex",
+    "expected_clean": false,
+    "expected_codes": ["MATH_BARE_FUNCTION"],
+    "description": "LaTeX math containing bare sin, log, and lim without backslashes."
+  },
+  {
+    "id": "math_inconsistent_symbols",
+    "path": "dataset/docs/math_inconsistent_symbols.tex",
+    "format": "latex",
+    "expected_clean": false,
+    "expected_codes": ["MATH_INCONSISTENT_SYMBOL"],
+    "description": "LaTeX math mixing \\epsilon/\\varepsilon and \\leq/\\le."
+  },
+  {
+    "id": "math_ascii_operators",
+    "path": "dataset/docs/math_ascii_operators.md",
+    "format": "markdown",
+    "expected_clean": false,
+    "expected_codes": ["MATH_ASCII_OPERATOR"],
+    "description": "Markdown math using plain ASCII <=, ->, and ... operators."
+  },
+  {
+    "id": "math_unbraced_script_asterisk",
+    "path": "dataset/docs/math_unbraced_script_asterisk.tex",
+    "format": "latex",
+    "expected_clean": false,
+    "expected_codes": ["MATH_UNBRACED_MULTI_SCRIPT", "MATH_ASTERISK_MULTIPLY"],
+    "description": "LaTeX math with unbraced multi-char subscript x_10 and literal asterisk a * b."
+  },
+  {
+    "id": "editorial_style_errors",
+    "path": "dataset/docs/editorial_style_errors.md",
+    "format": "markdown",
+    "expected_clean": false,
+    "expected_codes": [
+      "EDITORIAL_UK_SPELLING",
+      "EDITORIAL_REPEATED_WORD",
+      "EDITORIAL_WORDY_PHRASE"
+    ],
+    "description": "Markdown prose with UK spellings, repeated word 'the the', and wordy phrases."
+  },
+  {
+    "id": "editorial_instruction_violation",
+    "path": "dataset/docs/editorial_instruction_violation.md",
+    "format": "markdown",
+    "expected_clean": false,
+    "expected_codes": ["EDITORIAL_INSTRUCTION"],
+    "instructions": "Do not use contractions. Avoid first-person pronouns.",
+    "description": "Markdown prose violating explicit writing instructions (contractions and first person)."
+  }
+]

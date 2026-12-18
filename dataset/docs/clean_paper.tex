@@ -1,0 +1,32 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+\begin{document}
+
+\title{Linear Stability Analysis}
+\author{TexSure Reference Author}
+\maketitle
+
+\section{Introduction}
+This document presents a brief overview of linear stability for discrete systems.
+We analyze the behavior of perturbations around a fixed point.
+Small errors decay when the spectral radius stays strictly below one.
+
+\section{Formulation}
+Consider the state vector $x_{k} \in \mathbb{R}^{n}$ evolving under a smooth map.
+Linearizing around the equilibrium yields
+\begin{equation}
+  \delta_{k+1} = A \cdot \delta_{k}, \qquad \varepsilon > 0.
+\end{equation}
+For every eigenvalue $\lambda_{i}$ of $A$, stability requires $|\lambda_{i}| \leq 1$.
+In addition, the response satisfies
+\[
+  \lim_{k \to \infty} \log\left(1 + \sin^{2}(\theta_{k})\right) = 0.
+\]
+
+\section{Conclusion}
+Proper scaling helps optimize numerical accuracy during simulation.
+All notation and structure in this reference file follow standard US conventions.
+
+\end{document}

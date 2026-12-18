@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "texsure"
+version = "0.1.0"
+description = "Unified document QA for LaTeX, Markdown, mathematical notation, and editorial quality."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2",
+    "pyyaml>=6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+]
+llm = [
+    "openai>=1",
+    "anthropic>=0.40",
+    "google-genai>=1",
+]
+
+[project.scripts]
+texsure = "texsure.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+texsure = ["rubrics/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

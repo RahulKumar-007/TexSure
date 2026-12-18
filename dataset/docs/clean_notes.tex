@@ -1,0 +1,25 @@
+\documentclass{article}
+\usepackage{amsmath}
+
+\begin{document}
+
+\section{Convex Optimization Notes}
+We summarize a basic gradient descent update for smooth convex objectives.
+Each iteration reduces the objective value when the step size is bounded.
+
+\begin{align}
+  w_{t+1} &= w_{t} - \eta \nabla f(w_{t}), \\
+  f(w_{t}) - f(w^{\star}) &\leq \frac{1}{2 \eta t} \|w_{0} - w^{\star}\|^{2}.
+\end{align}
+
+\subsection{Implementation Details}
+The script tracks convergence using a fixed color palette for diagnostic plots.
+It validates step bounds with a standard escape sequence such as 100\% complete.
+An example verbatim snippet appears below:
+\begin{verbatim}
+# Unescaped { brace and $ sign inside verbatim are safe.
+for t in range(10):
+    step = eta * grad
+\end{verbatim}
+
+\end{document}

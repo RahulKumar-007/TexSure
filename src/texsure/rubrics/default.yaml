@@ -1,0 +1,44 @@
+name: default
+version: "1.0"
+pass_threshold: 75.0
+
+categories:
+  latex:
+    weight: 0.30
+    max_score: 100.0
+    description: "LaTeX syntax, environments, math delimiters, and compilation health."
+    penalties:
+      critical: 25.0
+      error: 10.0
+      warning: 4.0
+      info: 1.0
+
+  markdown:
+    weight: 0.20
+    max_score: 100.0
+    description: "Markdown structure, headings, code fences, lists, links, and formatting."
+    penalties:
+      critical: 25.0
+      error: 10.0
+      warning: 4.0
+      info: 1.0
+
+  math_notation:
+    weight: 0.25
+    max_score: 100.0
+    description: "Mathematical typography, operator names, symbol consistency, and conventions."
+    penalties:
+      critical: 25.0
+      error: 10.0
+      warning: 4.0
+      info: 1.0
+
+  editorial:
+    weight: 0.25
+    max_score: 100.0
+    description: "Clarity, grammar, US English conventions, style, and instruction adherence."
+    penalties:
+      critical: 25.0
+      error: 10.0
+      warning: 4.0
+      info: 1.0
